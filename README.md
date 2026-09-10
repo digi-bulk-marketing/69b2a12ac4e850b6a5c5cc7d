@@ -1,9 +1,14 @@
 # MR-KIT WhatsApp
 
-- Rebranding ID: 69b2a12ac4e850b6a5c5cc7d
-- User ID: 69b2a0e0c4e850b6a5c5b820
-- App name: MR-KIT WhatsApp
-- Product name: Button Sender
+MR-KIT WhatsApp by MR-KIT WhatsApp.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/9bc96715-1991-4084-992e-a14112085fdc.jpg
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/9bc96715-1991-4084-992e-a14112085fdc.jpg)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/69b2a12ac4e850b6a5c5cc7d/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **MR-KIT WhatsApp** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/69b2a12ac4e850b6a5c5cc7d/releases/latest) and reinstall.
